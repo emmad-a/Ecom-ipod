@@ -1,0 +1,16 @@
+[
+  { "id": "e1", "date": "2025-04-02", "displayDate": "02 APR", "venue": "Zenith", "city": "ROUEN", "country": "FR", "isSoldOut": true, "type": "tournee" },
+  { "id": "e2", "date": "2025-04-03", "displayDate": "03 APR", "venue": "Zenith", "city": "CAEN", "country": "FR", "isSoldOut": true, "type": "tournee" },
+  { "id": "e3", "date": "2025-04-05", "displayDate": "05 APR", "venue": "Arena", "city": "ORLEANS", "country": "FR", "isSoldOut": false, "type": "tournee" },
+  { "id": "e4", "date": "2025-04-08", "displayDate": "08 APR", "venue": "Zenith", "city": "TOULOUSE", "country": "FR", "isSoldOut": false, "type": "tournee" },
+  { "id": "e5", "date": "2025-04-10", "displayDate": "10 APR", "venue": "Zenith", "city": "CLERMONT-FERRAND", "country": "FR", "isSoldOut": false, "type": "tournee" },
+  { "id": "e6", "date": "2025-04-11", "displayDate": "11 APR", "venue": "Arena", "city": "GENEVE", "country": "CH", "isSoldOut": false, "type": "tournee" },
+  { "id": "e7", "date": "2025-04-16", "displayDate": "16 APR", "venue": "Arena", "city": "BREST", "country": "FR", "isSoldOut": true, "type": "tournee" },
+  { "id": "e8", "date": "2025-04-23", "displayDate": "23 APR", "venue": "Le Phare", "city": "CHAMBERY", "country": "FR", "isSoldOut": true, "type": "tournee" },
+  { "id": "e9", "date": "2025-04-25", "displayDate": "25 APR", "venue": "Palais Nikaia", "city": "NICE", "country": "FR", "isSoldOut": true, "type": "tournee" },
+  { "id": "e10", "date": "2025-04-26", "displayDate": "26 APR", "venue": "Le Dome", "city": "MARSEILLE", "country": "FR", "isSoldOut": true, "type": "tournee" },
+  { "id": "e11", "date": "2025-05-08", "displayDate": "08 MAY", "venue": "Galaxie", "city": "AMNEVILLE", "country": "FR", "isSoldOut": false, "type": "live" },
+  { "id": "e12", "date": "2025-05-10", "displayDate": "10 MAY", "venue": "Zenith", "city": "STRASBOURG", "country": "FR", "isSoldOut": false, "type": "live" },
+  { "id": "e13", "date": "2025-05-15", "displayDate": "15 MAY", "venue": "Arena", "city": "LAUSANNE", "country": "CH", "isSoldOut": false, "type": "live" },
+  { "id": "e14", "date": "2025-05-20", "displayDate": "20 MAY", "venue": "Arena", "city": "REIMS", "country": "FR", "isSoldOut": false, "type": "live" }
+]
